@@ -8,7 +8,7 @@
     t_pc: 'Corrección de pintura en el Valle Imperial | ACleaner Detailer',
     skip: 'Saltar al contenido',
     nav_home: 'Inicio', nav_auto: 'Detallado de autos', nav_ceramic: 'Recubrimiento cerámico', nav_paint: 'Corrección de pintura',
-    book: 'Reservar', call: 'Llamar', getquote: 'Pedir cotización', starting: 'Desde', learn: 'Ver detalles',
+    book: 'Reservar', gift: 'Tarjetas de regalo', call: 'Llamar', getquote: 'Pedir cotización', starting: 'Desde', learn: 'Ver detalles',
     h_eyebrow: 'Valle Imperial', h_title: 'Detallado de autos a domicilio en el Valle Imperial',
     h_lead: 'El sol del desierto, el polvo y los insectos maltratan su pintura. Llevamos un equipo completo de detallado a su entrada y le damos a su auto la limpieza que merece. Sin dejar el auto. Sin sala de espera.',
     quote_btn: 'Pida su cotización',
